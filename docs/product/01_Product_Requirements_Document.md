@@ -187,13 +187,73 @@ Its purpose is to become the central workspace where users think, learn, create,
 
 The long-term vision is to make EOS the primary interface through which users interact with artificial intelligence.
 
-# 3. Vision Statement
+---
 
-> *To be written.*
+# 3. Vision
 
-# 4. Mission Statement
+## Vision Statement
 
-> *To be written.*
+To build the world's most trusted personal AI operating system that helps people think, learn, create, organize, and automate their digital lives while keeping them in complete control of their data, privacy, and AI experience.
+
+---
+
+## Long-Term Vision
+
+EOS is not intended to be just another AI chatbot.
+
+The long-term vision is to create a unified AI platform where users can perform most of their daily digital activities from a single workspace.
+
+Over time, EOS aims to become an intelligent operating layer that connects conversations, knowledge, projects, automation, and external services into one seamless experience.
+
+---
+
+## Vision Principles
+
+The long-term vision of EOS is guided by the following principles:
+
+- Human-centered AI
+- Privacy by default
+- User ownership of data
+- Open and extensible architecture
+- AI provider independence
+- Transparent and trustworthy behavior
+- Continuous learning and improvement
+
+---
+
+# 4. Mission
+
+## Mission Statement
+
+Our mission is to simplify the way people interact with artificial intelligence by providing a secure, intelligent, and extensible platform that combines conversation, memory, productivity, and automation into one unified experience.
+
+---
+
+## How EOS Achieves Its Mission
+
+EOS achieves its mission by:
+
+- Providing intelligent AI assistance.
+- Remembering important long-term context.
+- Organizing projects and knowledge.
+- Automating repetitive tasks.
+- Supporting multiple AI providers.
+- Protecting user privacy and data ownership.
+- Remaining modular and extensible through plugins.
+
+---
+
+## Success Criteria
+
+EOS succeeds when users can:
+
+- Spend less time switching between applications.
+- Find information quickly.
+- Build a personal knowledge base.
+- Automate repetitive work.
+- Trust the platform with their daily workflow.
+
+---
 
 # 5. Problem Statement
 
