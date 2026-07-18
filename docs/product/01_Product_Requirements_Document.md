@@ -123,7 +123,69 @@ This document defines the functional and non-functional requirements that guide 
 
 # 2. Product Overview
 
+## What is EOS?
 
+EOS is a desktop-first AI platform that combines intelligent conversation, persistent memory, productivity tools, automation, and extensibility into a single application.
+
+Rather than functioning as only a chatbot, EOS acts as a unified workspace where users can manage knowledge, organize projects, automate repetitive tasks, and collaborate with multiple AI providers from one interface.
+
+EOS is designed with modular architecture, allowing individual components to evolve independently while maintaining a consistent user experience.
+
+---
+
+## Why EOS Exists
+
+Modern users rely on many disconnected tools:
+
+- AI chat applications
+- Note-taking software
+- Task managers
+- File explorers
+- Knowledge bases
+- Automation tools
+
+Switching between these applications reduces productivity and fragments information.
+
+EOS aims to bring these capabilities together into a single, organized, and privacy-respecting environment.
+
+---
+
+## Product Philosophy
+
+EOS is built around five fundamental ideas:
+
+1. AI should assist users rather than replace them.
+2. Users should own and control their data.
+3. Privacy should be a default, not an optional feature.
+4. The platform should remain flexible by supporting multiple AI providers.
+5. The architecture should be modular so new capabilities can be added without redesigning the entire system.
+
+---
+
+## High-Level Capabilities
+
+The initial version of EOS focuses on:
+
+- AI Chat
+- Long-Term Memory
+- Project Management
+- Knowledge Management
+- Local Storage
+- Plugin Support
+- Automation
+- Multi-AI Provider Support
+
+Additional capabilities will be introduced through future releases.
+
+---
+
+## Product Positioning
+
+EOS is positioned as a personal AI operating system rather than a traditional chatbot.
+
+Its purpose is to become the central workspace where users think, learn, create, organize, and automate their daily work.
+
+The long-term vision is to make EOS the primary interface through which users interact with artificial intelligence.
 
 # 3. Vision Statement
 
