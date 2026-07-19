@@ -257,51 +257,109 @@ EOS succeeds when users can:
 
 # 5. Problem Statement
 
-> *To be written.*
+## Overview
+
+The rapid growth of AI has introduced powerful tools, but it has also created new challenges. Users often rely on multiple disconnected applications for conversations, notes, tasks, knowledge management, automation, and file organization. This fragmented workflow reduces productivity and makes it difficult to maintain long-term context.
+
+EOS is designed to solve these problems by providing a unified, intelligent, and privacy-focused platform.
+
+---
+
+## Problems EOS Solves
+
+### PS-001 Fragmented AI Experience
+
+Users frequently switch between multiple AI tools and applications, resulting in fragmented workflows and reduced efficiency.
+
+### PS-002 Loss of Context
+
+Most AI assistants do not maintain meaningful long-term memory, forcing users to repeatedly explain the same information.
+
+### PS-003 Scattered Knowledge
+
+Notes, documents, conversations, and project information are spread across different applications, making information retrieval difficult.
+
+### PS-004 Privacy Concerns
+
+Many AI services require sending sensitive information to external servers without giving users sufficient control over their data.
+
+### PS-005 Vendor Lock-in
+
+Users become dependent on a single AI provider, making it difficult to switch providers or combine multiple models.
+
+### PS-006 Repetitive Work
+
+Many daily tasks are repetitive and require manual effort despite being suitable for automation.
+
 
 # 6. Goals
 
-> *To be written.*
+The primary goals of EOS are:
+
+- Provide a unified AI workspace.
+- Deliver persistent long-term memory.
+- Support multiple AI providers.
+- Protect user privacy.
+- Enable task automation.
+- Organize projects and knowledge efficiently.
+- Maintain a modular and extensible architecture.
+- Deliver a fast and intuitive desktop experience.
+
 
 # 7. Non-Goals
 
-> *To be written.*
+The initial release of EOS will NOT:
+
+- Replace the operating system.
+- Replace professional medical or legal advice.
+- Act without user permission.
+- Require a permanent internet connection for supported offline features.
+- Lock users into a single AI provider.
+- Collect unnecessary personal data.
+- Include enterprise collaboration features in the MVP.
+
 
 # 8. Target Users
 
-> *To be written.*
+EOS is designed primarily for:
 
-# 9. User Personas Summary
+## Primary Users
 
-> *To be written.*
+- Students
+- Developers
+- Researchers
+- Content Creators
+- Freelancers
+- Professionals
 
-# 10. Core Value Proposition
+## Future Users
 
-> *To be written.*
+- Small Teams
+- Startups
+- Enterprises
+- Educational Institutions
 
-# 11. Competitive Analysis
 
-> *To be written.*
+# 9. Core Value Proposition
 
-# 12. Product Scope
+EOS delivers value by combining multiple capabilities into a single platform.
 
-> *To be written.*
+Instead of switching between different AI tools, note-taking applications, task managers, and automation software, users interact with one intelligent workspace.
 
-# 13. Functional Requirements
+EOS provides:
 
-> *To be written.*
+- One workspace
+- Multiple AI providers
+- Persistent memory
+- Privacy-first architecture
+- Local data ownership
+- Automation
+- Plugin ecosystem
+- Modern desktop experience
 
-# 14. Non-Functional Requirements
+The objective is to reduce complexity while increasing productivity and user control.
 
-> *To be written.*
 
-# 15. User Stories
-
-> *To be written.*
-
-# 16. User Journey
-
-> *To be written.*
 
 # 17. System Context
 
