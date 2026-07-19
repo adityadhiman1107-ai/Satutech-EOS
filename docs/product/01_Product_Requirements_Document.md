@@ -360,7 +360,74 @@ EOS provides:
 The objective is to reduce complexity while increasing productivity and user control.
 
 
+# 10. Product Scope
 
+## MVP Scope (Version 1.0)
+
+The first release of EOS focuses on delivering a stable, secure, and extensible desktop application that provides the core AI experience.
+
+### Included Features
+
+- AI Chat Interface
+- Multi-AI Provider Support
+- Long-Term Memory
+- Project Management
+- Notes & Knowledge Base
+- Local Data Storage
+- Plugin System (Foundation)
+- Settings & Configuration
+- Conversation History
+- File Attachment Support
+- Basic Task Automation
+- Logging & Diagnostics
+
+### Out of Scope
+
+The following features are intentionally excluded from Version 1.0:
+
+- Mobile Applications
+- Web Application
+- Enterprise Collaboration
+- Marketplace
+- Cloud Synchronization
+- Team Workspaces
+- Voice Calls
+- Video Calls
+- Public API
+
+
+# 11. Functional Requirements
+
+| ID | Requirement | Priority | Status |
+|----|-------------|----------|--------|
+| FR-001 | User can chat with EOS using natural language. | Must | Planned |
+| FR-002 | EOS supports multiple AI providers. | Must | Planned |
+| FR-003 | EOS stores long-term memory locally. | Must | Planned |
+| FR-004 | Users can create and manage projects. | Must | Planned |
+| FR-005 | Users can organize notes and knowledge. | Must | Planned |
+| FR-006 | EOS remembers previous conversations. | Must | Planned |
+| FR-007 | Users can configure AI providers. | Must | Planned |
+| FR-008 | EOS supports plugins through a modular architecture. | Should | Planned |
+| FR-009 | Users can attach files to conversations. | Should | Planned |
+| FR-010 | EOS maintains conversation history. | Must | Planned |
+| FR-011 | Users can manage application settings. | Must | Planned |
+| FR-012 | EOS provides logging and diagnostics. | Should | Planned |
+
+
+# 12. Non-Functional Requirements
+
+| ID | Requirement |
+|----|-------------|
+| NFR-001 | The application shall start within 5 seconds on supported hardware. |
+| NFR-002 | Sensitive user data shall be encrypted when stored locally. |
+| NFR-003 | The architecture shall remain modular and maintainable. |
+| NFR-004 | The system shall support multiple AI providers through a provider abstraction layer. |
+| NFR-005 | The application shall support offline functionality where practical. |
+| NFR-006 | The application shall provide structured logging for debugging. |
+| NFR-007 | Components shall remain loosely coupled. |
+| NFR-008 | The user interface shall remain responsive during long-running tasks. |
+| NFR-009 | Configuration shall be stored separately from source code. |
+| NFR-010 | The system shall support future plugin expansion without major architectural changes. |
 # 17. System Context
 
 > *To be written.*
