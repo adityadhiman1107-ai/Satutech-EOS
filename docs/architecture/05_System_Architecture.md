@@ -28,7 +28,7 @@ Related Documents:
   - 11_Plugin_Architecture.md
 ---
 
-# Satutech EOS System Architecture
+# Satutech-EOS System Architecture
 
 ---
 
@@ -38,12 +38,12 @@ Related Documents:
 2. Architecture Goals
 3. Design Principles
 4. High-Level Architecture
-5. Architectural Layers
-6. Core Components
-7. Data Flow
-8. Communication Flow
-9. Scalability Strategy
-10. Technology Stack
+5. Multi-Platform Architecture
+6. Architectural Layers
+7. Core Components
+8. Data Flow
+9. Communication Flow
+10. Scalability Strategy. .Technology Stack
 11. Quality Attributes
 12. Architecture Governance
 13. Version History
@@ -176,7 +176,238 @@ Each layer communicates only with adjacent layers through well-defined interface
 
 ---
 
-# 5. Architectural Layers
+# 5.Multi-Platform Architecture
+
+## Overview
+
+Satutech EOS is designed as an AI Core Platform rather than a desktop-only application.
+
+The core business logic remains independent of any specific user interface or hardware platform.
+
+This architecture allows multiple clients to interact with the same EOS Core without duplicating business logic.
+
+---
+
+## Architecture Philosophy
+
+Satutech EOS consists of two major parts:
+
+1. Client Layer
+2. EOS Core
+
+The Client Layer handles user interaction.
+
+The EOS Core contains all intelligence and business logic.
+
+---
+
+## High-Level Platform Architecture
+
+                        +-------------------------+
+                        |        User             |
+                        +------------+------------+
+                                     |
+                 +-------------------+-------------------+
+                 |                   |                   |
+                 ▼                   ▼                   ▼
+        Desktop Application    Hardware Device     Future Mobile App
+        (CustomTkinter)      (Microphone/Display)   (Android/iOS)
+                 |                   |                   |
+                 +-------------------+-------------------+
+                                     |
+                                     ▼
+                    =====================================
+                           EOS Core Platform
+                    =====================================
+
+                      Conversation Engine
+
+                      Memory Engine
+
+                      Project Manager
+
+                      Notes Manager
+
+                      AI Provider Manager
+
+                      Plugin Manager
+
+                      Configuration Manager
+
+                      Security Manager
+
+                    =====================================
+                                     |
+                +--------------------+----------------------+
+                |                    |                      |
+                ▼                    ▼                      ▼
+           SQLite Database      Local Files         AI Providers
+                                                   OpenAI
+                                                   Anthropic
+                                                   Gemini
+                                                   Ollama
+                                                   Future Providers
+
+---
+
+## Client Responsibilities
+
+Each client is responsible only for:
+
+- Receiving user input.
+- Displaying responses.
+- Platform-specific interactions.
+- Hardware integration.
+- Local rendering.
+
+Clients should never contain business logic.
+
+---
+
+## EOS Core Responsibilities
+
+The EOS Core is responsible for:
+
+- Conversation management.
+- AI orchestration.
+- Memory management.
+- Project management.
+- Notes.
+- Search.
+- Business rules.
+- Plugin execution.
+- Security.
+- Data management.
+
+Every client communicates with the same EOS Core.
+
+---
+
+## Desktop Workflow
+
+User
+
+↓
+
+Desktop UI
+
+↓
+
+EOS Core
+
+↓
+
+AI Provider
+
+↓
+
+EOS Core
+
+↓
+
+Desktop UI
+
+↓
+
+User
+
+---
+
+## Hardware Workflow
+
+User Voice
+
+↓
+
+Microphone
+
+↓
+
+Speech Recognition
+
+↓
+
+EOS Core
+
+↓
+
+AI Provider
+
+↓
+
+EOS Core
+
+↓
+
+Speech Synthesis
+
+↓
+
+Speaker
+
+---
+
+## Future Mobile Workflow
+
+User
+
+↓
+
+Mobile App
+
+↓
+
+EOS Core
+
+↓
+
+AI Provider
+
+↓
+
+EOS Core
+
+↓
+
+Mobile App
+
+↓
+
+User
+
+---
+
+## Benefits
+
+This architecture provides:
+
+- Single business logic.
+- Multiple user interfaces.
+- Easier maintenance.
+- Lower development cost.
+- Shared memory system.
+- Shared AI providers.
+- Consistent user experience.
+- Future hardware compatibility.
+
+---
+
+## Design Principle
+
+The EOS Core must never depend on:
+
+- Desktop UI
+- Mobile UI
+- Hardware devices
+- Input methods
+- Output methods
+
+Instead, every client depends on the EOS Core.
+
+This ensures that Satutech EOS can evolve into a complete AI ecosystem while preserving a single source of business logic.
+
+
+# 6. Architectural Layers
 
 ## Layer 1 — Presentation Layer
 
@@ -335,7 +566,7 @@ The Domain Layer must never depend on outer layers.
 
 ---
 
-# 6. Core Components
+# 7. Core Components
 
 ## Overview
 
@@ -343,7 +574,7 @@ Satutech EOS is composed of independent but interconnected components. Each comp
 
 ---
 
-## 6.1 User Interface Module
+## 7.1 User Interface Module
 
 ### Responsibility
 
@@ -364,7 +595,7 @@ This module never contains business logic.
 
 ---
 
-## 6.2 Conversation Engine
+## 7.2 Conversation Engine
 
 ### Responsibility
 
@@ -382,7 +613,7 @@ Manages all conversations between the user and AI providers.
 
 ---
 
-## 6.3 Memory Engine
+## 7.3 Memory Engine
 
 ### Responsibility
 
@@ -401,7 +632,7 @@ The Memory Engine is one of the core differentiators of Satutech EOS.
 
 ---
 
-## 6.4 Project Manager
+## 7.4 Project Manager
 
 ### Responsibility
 
@@ -419,7 +650,7 @@ Projects act as the primary organizational unit.
 
 ---
 
-## 6.5 AI Provider Manager
+## 7.5 AI Provider Manager
 
 ### Responsibility
 
@@ -446,7 +677,7 @@ The rest of the application should remain independent of provider-specific APIs.
 
 ---
 
-## 6.6 File Manager
+## 7.6 File Manager
 
 ### Responsibility
 
@@ -462,7 +693,7 @@ Handles all file operations.
 
 ---
 
-## 6.7 Plugin Manager
+## 7.7 Plugin Manager
 
 ### Responsibility
 
@@ -480,7 +711,7 @@ The plugin system extends functionality without modifying the core application.
 
 ---
 
-## 6.8 Configuration Manager
+## 7.8 Configuration Manager
 
 ### Responsibility
 
@@ -496,7 +727,7 @@ Centralizes application configuration.
 
 ---
 
-## 6.9 Logging System
+## 7.9 Logging System
 
 ### Responsibility
 
@@ -514,7 +745,7 @@ Logging should never expose sensitive user information.
 
 ---
 
-# 7. Data Flow
+# 8. Data Flow
 
 ## Overview
 
@@ -586,7 +817,7 @@ User
 
 ---
 
-# 8. Communication Flow
+# 9. Communication Flow
 
 ## Internal Communication
 
@@ -659,7 +890,7 @@ Ollama Local Server
 These principles ensure that new providers, plugins, and infrastructure components can be introduced without impacting the core business logic.
 
 ---
-# 9. Scalability Strategy
+# 10. Scalability Strategy
 
 ## Overview
 
@@ -722,7 +953,7 @@ The plugin architecture should allow third-party functionality without modifying
 
 ---
 
-# 10. Technology Stack
+# 11. Technology Stack
 
 ## Programming Language
 
@@ -781,7 +1012,7 @@ The plugin architecture should allow third-party functionality without modifying
 
 ---
 
-# 11. Quality Attributes
+# 12. Quality Attributes
 
 The architecture is evaluated against the following quality attributes.
 
@@ -847,7 +1078,7 @@ The architecture is evaluated against the following quality attributes.
 
 ---
 
-# 12. Architecture Governance
+# 13. Architecture Governance
 
 ## Purpose
 
@@ -891,7 +1122,7 @@ Major architectural decisions must be recorded using **Architecture Decision Rec
 
 ---
 
-# 13. Version History
+# 14. Version History
 
 | Version | Date | Author | Description |
 |---------|------|--------|-------------|
