@@ -33,7 +33,7 @@ FILES = {
 logs/
 """,
     "LICENSE": "Copyright (c) SATUTECH",
-    "main.py": '''def main():
+    "main.py": """def main():
     print("=" * 50)
     print("SATUTECH EOS")
     print("Version 0.1")
@@ -43,7 +43,7 @@ logs/
 
 if __name__ == "__main__":
     main()
-''',
+""",
 }
 
 
